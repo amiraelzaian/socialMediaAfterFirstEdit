@@ -1,0 +1,36 @@
+<div
+  class="modal fade"
+  id="confirmDeletePostModal"
+  tabindex="-1"
+  aria-labelledby="confirmDeletePostLabel"
+  aria-hidden="true"
+>
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="post-modal-title fs-5" id="confirmDeltePostLabel">
+          Delete Post
+        </h1>
+        <button
+          type="button"
+          class="btn-close"
+          data-bs-dismiss="modal"
+          aria-label="Close"
+        ></button>
+      </div>
+      <div class="modal-body">
+        <form id="newPostForm" onsubmit="ConfirmDeletePost(event)">
+          <div class="mb-3">
+            <p id="text-of-confirm" style="color: red; font-weight: bold">
+              Are you sure that you want to delete this post ?
+            </p>
+            <input type="hidden" id="del-post-id-input" />
+            <button id="submit-btn" type="submit" class="btn btn-danger w-100">
+              Delete
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>

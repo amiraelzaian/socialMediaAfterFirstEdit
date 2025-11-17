@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Tarmeez - A social platform to share posts, images, and interact with others."
+    />
+    <link rel="canonical" href="http://127.0.0.1:5500/home.html" />
+    <link rel="icon" type="image/jpg" href="./pics/profileone.jpg" />
+
+    <title>Home</title>
+    <script src="./node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <link
+      rel="stylesheet"
+      href="./node_modules/bootstrap/dist/css/bootstrap.min.css"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+
+    <script src="mainLogic.js" defer></script>
+    <script src="main.js" defer></script>
+    <link rel="stylesheet" href="css.css" />
+    <style></style>
+  </head>
+
+  <body>
+    <!--loader-->
+    <div id="loader-spinner">
+      <div class="loader"></div>
+    </div>
+    <!--//loader//-->
+    <!--nav-->
+    <div class="nav-bar"></div>
+    <!--//nav//-->
+    <!--posts-->
+    <div
+      class="container posts-wrapper d-flex justify-content-center align-items-center flex-column rounded-3"
+    >
+      <!--post-->
+    </div>
+    <!--//posts//-->
+
+    <!--add btn-->
+    <div id="add-btn" class="d-none" onclick="showNewPostModal()">+</div>
+    <!--//add btn//-->
+
+    <!--scroll button-->
+    <button id="scrol-to-top">▲</button>
+    <!--//scroll button//-->
+  </body>
+</html>
